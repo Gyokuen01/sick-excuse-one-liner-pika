@@ -1,3 +1,5 @@
+"""One-line sick excuse entry: writes the winning excuse to entry.txt."""
+
 import os
 
 EXCUSE = (
